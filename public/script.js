@@ -48,8 +48,8 @@ async function startQuiz() {
         if (!response.ok) {
             throw new Error("Unable to fetch questions");
         }
-
-        questions = await response.json();
+        const data = await response.json();
+        questions = data.questions;
 
         currentQuestion = 0;
         answers = new Array(questions.length).fill(null);
