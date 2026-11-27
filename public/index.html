@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Quiz Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Welcome Page -->
+        <section id="welcome-screen">
+
+            <h1>Online Quiz Application</h1>
+
+            <p>Welcome! Test your knowledge with our quiz.</p>
+
+            <input
+                type="text"
+                id="student-name"
+                placeholder="Enter your name"
+            >
+
+            <button id="startBtn">Start Quiz</button>
+
+        </section>
+
+
+        <!-- Quiz Page -->
+        <section id="quiz-screen" class="hidden">
+
+            <h2>Let's Start the Quiz!</h2>
+
+            <div class="quiz-info">
+                <span id="question-number">Question 1</span>
+                <span id="timer">Time: 05:00</span>
+            </div>
+
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h3 id="question">Question appears here</h3>
+
+            <div id="options"></div>
+
+            <div class="buttons">
+
+                <button id="previous-btn">Previous</button>
+
+                <button id="next-btn">Next</button>
+
+                <button id="submit-btn" class="hidden">
+                    Submit Quiz
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Result Page -->
+        <section id="result-screen" class="hidden">
+
+            <h1>Quiz Completed!</h1>
+
+            <h2 id="result-name"></h2>
+
+            <h2 id="score">Your Score</h2>
+
+            <p id="percentage"></p>
+
+            <button id="restart-btn">Restart Quiz</button>
+
+        </section>
+
+
+        <!-- Team Details -->
+        <section id="team-section">
+
+            <h2>Our Project Team</h2>
+
+            <p>Developed by our team</p>
+
+            <p>Online Quiz Application</p>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
