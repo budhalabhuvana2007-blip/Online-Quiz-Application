@@ -4,7 +4,7 @@
 let questions = [];
 let currentQuestion = 0;
 let answers = [];
-let studentName = "";
+let sessionId = "";
 let timeLeft = 300;
 let timerInterval;
 
@@ -49,6 +49,7 @@ async function startQuiz() {
             throw new Error("Unable to fetch questions");
         }
         const data = await response.json();
+        sessionId = data.sessionId;
         questions = data.questions;
 
         currentQuestion = 0;
@@ -168,7 +169,8 @@ async function submitQuiz() {
             },
             body: JSON.stringify({
                 studentName: studentName,
-                answers: answers
+                answers: answers,   
+               sessionId: sessionId
             })
         });
 
